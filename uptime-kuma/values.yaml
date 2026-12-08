@@ -107,5 +107,5 @@ tolerations: []
 affinity: {}
 
 testPod:
-  image: docker.io/busybox@sha256:e3652a00a2fabd16ce889f0aa32c38eec347b997e73bd09e69c962ec7f8732ee
+  image: docker.io/busybox@sha256:a46257e06c82ad85242d0d38077d0a52d9896389ca60a1a59d3463db586e5fa4
   annotations: {}
